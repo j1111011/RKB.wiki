@@ -10,4 +10,4 @@
 
 ### Android ScreenShot:
 
-![Android Input Method](http://7xrgjr.com1.z0.glb.clouddn.com/screenshot-android.png)
+![Android Input Method](http://7xrgjr.com1.z0.glb.clouddn.com/screenshot-android.jpeg)
